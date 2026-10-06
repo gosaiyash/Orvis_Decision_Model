@@ -1,0 +1,86 @@
+=== challenge ===
+N=51  all_5_correct=0.5882
+Gated: correct=0.647 fallback=0.353 wrong=0.000
+
+[route]  accuracy=0.6471
+  class                  prec    rec     f1  support
+  GENERAL_QA            1.000  0.400  0.571        5
+  CHAT                  0.000  0.000  0.000        4
+  RAG                   1.000  0.750  0.857        4
+  WEB_SEARCH            1.000  0.600  0.750        5
+  FILE_SEARCH           1.000  0.750  0.857        4
+  FILE_CREATE           1.000  1.000  1.000        3
+  FILE_DELETE           1.000  1.000  1.000        3
+  OPEN_APP              1.000  0.500  0.667        4
+  DEVICE_CONTROL        1.000  0.500  0.667        4
+  SYSTEM_COMMAND        1.000  0.400  0.571        5
+  UNKNOWN               0.357  1.000  0.526       10
+[knowledge_source]  accuracy=0.7647
+  class                  prec    rec     f1  support
+  NONE                  0.633  1.000  0.776       19
+  PRIVATE_DOCUMENT      1.000  0.750  0.857        4
+  LOCAL_FILE            1.000  0.900  0.947       10
+  VECTOR_DB             0.000  0.000  0.000        0
+  WEB                   0.750  0.600  0.667        5
+  MEMORY                0.000  0.000  0.000        0
+  SYSTEM                1.000  0.385  0.556       13
+[operation]  accuracy=0.6471
+  class                  prec    rec     f1  support
+  NONE                  0.357  1.000  0.526       10
+  ANSWER                1.000  0.400  0.571        5
+  RETRIEVE              1.000  0.750  0.857        4
+  SEARCH                1.000  0.667  0.800        9
+  CREATE                1.000  1.000  1.000        5
+  DELETE                1.000  1.000  1.000        3
+  OPEN                  1.000  0.500  0.667        4
+  UPDATE                0.000  0.000  0.000        0
+  EXECUTE               0.000  0.000  0.000        3
+  CONTROL               1.000  0.500  0.667        4
+  CHAT                  0.000  0.000  0.000        4
+[time_dependency]  accuracy=0.6078
+  class                  prec    rec     f1  support
+  STATIC                0.947  0.581  0.720       31
+  CURRENT               1.000  0.143  0.250        7
+  HISTORICAL            0.000  0.000  0.000        1
+  SCHEDULED             1.000  1.000  1.000        2
+  UNKNOWN               0.357  1.000  0.526       10
+[tool_required]  accuracy=0.6275
+  class                  prec    rec     f1  support
+  NONE                  0.357  1.000  0.526       10
+  LLM                   1.000  0.222  0.364        9
+  VECTOR_DB             1.000  0.750  0.857        4
+  WEB_SEARCH            1.000  0.600  0.750        5
+  FILE_SYSTEM           1.000  0.900  0.947       10
+  APP_MANAGER           1.000  0.250  0.400        4
+  DEVICE_CONTROL        1.000  0.500  0.667        4
+  BROWSER               0.000  0.000  0.000        0
+  MEMORY                0.000  0.000  0.000        0
+  OS_COMMAND            1.000  0.400  0.571        5
+
+--- Misclassified sentences ---
+[CHAT]  4 errors:
+    'hey there' -> true=CHAT, pred=UNKNOWN
+    'you are quite helpful' -> true=CHAT, pred=UNKNOWN
+    'I just wanted to say hi' -> true=CHAT, pred=UNKNOWN
+    'can we have a quick chat' -> true=CHAT, pred=UNKNOWN
+[DEVICE_CONTROL]  2 errors:
+    'make the screen brighter please' -> true=DEVICE_CONTROL, pred=UNKNOWN
+    'please turn off bluetooth' -> true=DEVICE_CONTROL, pred=UNKNOWN
+[FILE_SEARCH]  1 errors:
+    'where did I save my machine learning notes' -> true=FILE_SEARCH, pred=UNKNOWN
+[GENERAL_QA]  3 errors:
+    'could you break down how neural networks function' -> true=GENERAL_QA, pred=UNKNOWN
+    'I am curious about quantum entanglement' -> true=GENERAL_QA, pred=UNKNOWN
+    'what is the difference between supervised and unsupervised learning' -> true=GENERAL_QA, pred=UNKNOWN
+[OPEN_APP]  2 errors:
+    'fire up spotify for me' -> true=OPEN_APP, pred=UNKNOWN
+    'can you get chrome running' -> true=OPEN_APP, pred=UNKNOWN
+[RAG]  1 errors:
+    'what do my saved documents say about neural networks' -> true=RAG, pred=UNKNOWN
+[SYSTEM_COMMAND]  3 errors:
+    'what processes are currently running on my system' -> true=SYSTEM_COMMAND, pred=UNKNOWN
+    'check how much memory is being used' -> true=SYSTEM_COMMAND, pred=UNKNOWN
+    'show me the current time' -> true=SYSTEM_COMMAND, pred=UNKNOWN
+[WEB_SEARCH]  2 errors:
+    'what are the current bitcoin prices' -> true=WEB_SEARCH, pred=UNKNOWN
+    'get me information about the stock market from the web' -> true=WEB_SEARCH, pred=UNKNOWN

@@ -1,0 +1,597 @@
+text,route,knowledge_source,operation,time_dependency,tool_required
+switch on the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on night mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on wifi,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+switch on bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+tell me about cryptography,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about neuroscience,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about world war 2,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about the French Revolution,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about climate change,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about deep learning,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about the Roman Empire,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+tell me about machine learning,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+search online for information about renewable energy,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about cryptography,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about machine learning,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about artificial intelligence,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about climate change,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about the Roman Empire,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about the French Revolution,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search online for information about neuroscience,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+that was helpful thank you,CHAT,NONE,CHAT,STATIC,LLM
+what is latest news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is live scores,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is current events,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is recent updates,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is today's headlines,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is current exchange rate,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is today's weather,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what is breaking news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what was my last question,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+please launch Chrome,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch Excel,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch VLC,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch Word,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch Firefox,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch the terminal,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch the browser,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+please launch the calculator,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+what time is it,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+retrieve black holes from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve climate change from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve the French Revolution from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve quantum computing from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve the Roman Empire from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve evolution from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve neuroscience from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+retrieve deep learning from my private collection,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search the internet for live scores,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for today's weather,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for recent developments,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for latest news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for breaking news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for current events,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for current exchange rate,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet for the latest research,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+good morning,CHAT,NONE,CHAT,STATIC,LLM
+find information about machine learning online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about renewable energy online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about world war 2 online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about Python programming online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about the Roman Empire online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about neuroscience online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about artificial intelligence online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+find information about climate change online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+show me today's date,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+set a timer for artificial intelligence,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for black holes,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for Python programming,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for deep learning,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for quantum computing,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for cryptography,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for climate change,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a timer for neuroscience,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+what happened with world war 2 in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with artificial intelligence in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with evolution in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with the French Revolution in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with neuroscience in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with quantum computing in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with the Roman Empire in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what happened with Python programming in history,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+show cpu usage,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+do not delete my diary,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete the contract,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete the invoice,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete my notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete my todo list,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete my journal,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete the budget spreadsheet,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not delete the project report,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+create the project report,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create my todo list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create my journal,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create my diary,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create the invoice,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create my research notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create the meeting minutes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+disable the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable airplane mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable the brightness,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+disable the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+help me find the invoice,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find my diary,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find my code file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find the lecture notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find my resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+help me find the project report,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+mute the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute the brightness,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute night mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute airplane mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+can you do nothing,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+look up current exchange rate online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up today's weather online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up current events online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up latest news online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up today's headlines online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up the latest research online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up recent developments online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+look up today's news online,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+save a new file as my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as my todo list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as the meeting minutes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as my notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+save a new file as the budget spreadsheet,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+buy me coffee,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+locate the project report,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate the invoice,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate the contract,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate the budget spreadsheet,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate my code file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate my research notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+I want to delete my resume,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete the lecture notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete my journal,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete my code file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+I want to delete the presentation,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+create a new file called the lecture notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called my todo list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called my research notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called my notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called the project report,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called my diary,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new file called my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+do not search for the Roman Empire,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for Python programming,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for neuroscience,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for the stock market,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for quantum computing,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for artificial intelligence,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for black holes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not search for renewable energy,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+find my resume on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the lecture notes on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my todo list on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my diary on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the meeting minutes on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the budget spreadsheet on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my code file on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the project report on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+generate the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate my todo list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate my journal,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate my research notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate the budget spreadsheet,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+generate my resume,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+schedule an alarm for Python programming,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for the French Revolution,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for the stock market,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for deep learning,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for quantum computing,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for evolution,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for the Roman Empire,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+schedule an alarm for cryptography,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+open up Chrome,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up Discord,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up Zoom,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up the terminal,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up the calendar,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up Word,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up the calculator,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open up Excel,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+give me an overview of cryptography,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of black holes,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of renewable energy,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of neuroscience,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of the French Revolution,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of machine learning,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of quantum computing,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+give me an overview of artificial intelligence,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+show me my code file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me my resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me my research notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me the contract,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me my notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me the presentation,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+execute a shell command,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+never search my files for my notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for the invoice,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for the meeting minutes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for the presentation,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for my todo list,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for my resume,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for the lecture notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never search my files for my research notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+where is my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is the meeting minutes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is my code file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is the contract,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is my notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is my shopping list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where is my resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+hello,CHAT,NONE,CHAT,STATIC,LLM
+explain the Roman Empire to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain quantum computing to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain evolution to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain black holes to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain Python programming to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain the stock market to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain machine learning to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain cryptography to me,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+please do not remove my research notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove my todo list,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove the project report,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove the lecture notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove the presentation,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove my notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove my resume,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please do not remove the meeting minutes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+zxywvut,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+what did I ask you earlier,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+what were the origins of cryptography,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of evolution,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of the stock market,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of quantum computing,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of climate change,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of artificial intelligence,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of black holes,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what were the origins of Python programming,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+do not open Firefox,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Discord,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Notepad,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open VLC,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Word,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Chrome,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Spotify,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not open Zoom,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+describe evolution in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe machine learning in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe Python programming in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe deep learning in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe cryptography in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe quantum computing in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe world war 2 in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+describe the stock market in simple terms,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+start Slack,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start VS Code,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Discord,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Excel,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Notepad,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Zoom,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Firefox,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+start Chrome,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+get me the document about black holes from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about evolution from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about Python programming from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about world war 2 from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about quantum computing from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about the French Revolution from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about the stock market from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+get me the document about renewable energy from my database,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for the project report in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for my todo list in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for my code file in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for the presentation in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for the contract in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for the meeting minutes in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for the budget spreadsheet in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for my resume in my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+query my private knowledge base for evolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for cryptography,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for world war 2,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for black holes,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for machine learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for the French Revolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for quantum computing,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+query my private knowledge base for renewable energy,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+historically speaking what is cryptography,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is world war 2,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is evolution,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is Python programming,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is deep learning,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is the French Revolution,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is renewable energy,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+historically speaking what is climate change,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+make the project report,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make the invoice,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make my resume,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make my diary,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make my notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+order pizza for me,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+delete my journal,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete my notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete my resume,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+delete the presentation,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+write my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write my resume,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write my notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write the budget spreadsheet,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+write my journal,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+how is your day going,CHAT,NONE,CHAT,STATIC,LLM
+erase my shopping list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase my code file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase the lecture notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase my resume,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+erase the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+what is the current time,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+never delete my resume,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete my todo list,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete the lecture notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete my shopping list,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete my notes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete the presentation,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete the contract,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never delete the meeting minutes,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+decrease wifi,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease night mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease airplane mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease the brightness,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+decrease the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+get rid of the budget spreadsheet,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of the lecture notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my code file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+show disk usage,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+show me current bitcoin price from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me current events from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me today's weather from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me today's headlines from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me today's news from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me the latest research from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me recent developments from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+show me current exchange rate from the internet,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+can you find my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find the meeting minutes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find the contract,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find the budget spreadsheet,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find the presentation,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find the invoice,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you find my diary,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+set a reminder for evolution,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for machine learning,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for cryptography,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for neuroscience,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for the Roman Empire,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for artificial intelligence,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for Python programming,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+set a reminder for black holes,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+navigate to Notepad,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to Chrome,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to Word,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to Slack,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to the calendar,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to VLC,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to Zoom,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+navigate to Excel,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+search my knowledge base for artificial intelligence,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for evolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for the Roman Empire,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for the stock market,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for Python programming,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for cryptography,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for deep learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my knowledge base for renewable energy,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what is the date today,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+look up cryptography in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up climate change in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up black holes in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up renewable energy in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up Python programming in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up evolution in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up artificial intelligence in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look up the French Revolution in my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+list all running processes,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+check memory usage,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+hmm,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+find my private notes about world war 2,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about quantum computing,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about Python programming,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about machine learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about neuroscience,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about deep learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about the Roman Empire,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about the French Revolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+browse the web for today's headlines,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for live scores,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for recent updates,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for latest news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for today's weather,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for today's news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for current bitcoin price,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+browse the web for current events,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search my vector database for black holes,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for artificial intelligence,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for quantum computing,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for world war 2,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for machine learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for evolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for neuroscience,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search my vector database for climate change,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search online for today's weather,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for current bitcoin price,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for breaking news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for today's news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for recent updates,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for current exchange rate,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for today's headlines,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search online for live scores,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+toggle the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle the brightness,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle night mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle airplane mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+toggle bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+open Word,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open VLC,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open Excel,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open the calculator,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open Zoom,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open Discord,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open Notepad,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+open Spotify,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+trash my journal,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash the budget spreadsheet,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash my resume,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash my shopping list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+open the calendar in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open Zoom in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open Discord in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open the terminal in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open Slack in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open Excel in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open Word in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open VS Code in the browser,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+find information about quantum computing in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about the stock market in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about climate change in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about artificial intelligence in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about evolution in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about black holes in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about the Roman Empire in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find information about neuroscience in my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+start a new document called the lecture notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called the invoice,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called my diary,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called the contract,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new document called my research notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+look up black holes on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up evolution on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up world war 2 on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up renewable energy on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up artificial intelligence on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up machine learning on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up neuroscience on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up quantum computing on the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+what can you do,CHAT,NONE,CHAT,STATIC,LLM
+run a system command,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+what did I tell you before,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+when did renewable energy start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did the French Revolution start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did black holes start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did evolution start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did Python programming start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did cryptography start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did the Roman Empire start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+when did deep learning start,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+can you explain quantum computing,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain the Roman Empire,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain the stock market,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain neuroscience,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain Python programming,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain climate change,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain deep learning,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you explain world war 2,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+let us chat for a while,CHAT,NONE,CHAT,STATIC,LLM
+make a new file named my notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named my shopping list,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named my research notes,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named my code file,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named the presentation,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named the invoice,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named the budget spreadsheet,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+make a new file named the project report,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+xkdj fjdks opqr,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please remove the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove the project report,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove the budget spreadsheet,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove my journal,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please remove my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove the lecture notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove the contract,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove my notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove my resume,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove the project report,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove my code file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+do you remember what we talked about,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+find my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the project report,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my diary,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the presentation,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the budget spreadsheet,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find the lecture notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+find my resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+google breaking news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google today's headlines,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google today's weather,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google recent updates,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google current bitcoin price,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google the latest research,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google recent developments,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+google current exchange rate,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+recall our previous conversation,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+create a scheduled task for world war 2,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for Python programming,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for quantum computing,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for neuroscience,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for the stock market,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for black holes,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for the French Revolution,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+create a scheduled task for cryptography,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+123 456 789,UNKNOWN,NONE,NONE,UNKNOWN,NONE

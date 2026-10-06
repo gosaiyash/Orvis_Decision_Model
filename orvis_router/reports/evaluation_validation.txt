@@ -1,0 +1,99 @@
+=== validation ===
+N=116  all_5_correct=0.5517
+Gated: correct=0.716 fallback=0.224 wrong=0.060
+
+[route]  accuracy=0.7155
+  class                  prec    rec     f1  support
+  GENERAL_QA            0.000  0.000  0.000        0
+  CHAT                  0.000  0.000  0.000        1
+  RAG                   1.000  1.000  1.000       16
+  WEB_SEARCH            1.000  0.938  0.968       32
+  FILE_SEARCH           1.000  0.438  0.609       16
+  FILE_CREATE           0.000  0.000  0.000        0
+  FILE_DELETE           1.000  1.000  1.000        8
+  OPEN_APP              1.000  0.438  0.609       16
+  DEVICE_CONTROL        1.000  0.812  0.897       16
+  SYSTEM_COMMAND        0.000  0.000  0.000        9
+  UNKNOWN               0.071  1.000  0.133        2
+[knowledge_source]  accuracy=0.7241
+  class                  prec    rec     f1  support
+  NONE                  0.086  1.000  0.158        3
+  PRIVATE_DOCUMENT      1.000  1.000  1.000       16
+  LOCAL_FILE            1.000  0.625  0.769       24
+  VECTOR_DB             0.000  0.000  0.000        0
+  WEB                   1.000  0.938  0.968       32
+  MEMORY                0.000  0.000  0.000        0
+  SYSTEM                1.000  0.488  0.656       41
+[operation]  accuracy=0.7155
+  class                  prec    rec     f1  support
+  NONE                  0.071  1.000  0.133        2
+  ANSWER                0.000  0.000  0.000        0
+  RETRIEVE              1.000  1.000  1.000       16
+  SEARCH                1.000  0.771  0.871       48
+  CREATE                0.000  0.000  0.000        8
+  DELETE                1.000  1.000  1.000        8
+  OPEN                  1.000  0.438  0.609       16
+  UPDATE                0.000  0.000  0.000        0
+  EXECUTE               0.000  0.000  0.000        1
+  CONTROL               1.000  0.812  0.897       16
+  CHAT                  0.000  0.000  0.000        1
+[time_dependency]  accuracy=0.5517
+  class                  prec    rec     f1  support
+  STATIC                0.771  0.659  0.711       82
+  CURRENT               0.444  1.000  0.615        8
+  HISTORICAL            0.000  0.000  0.000       16
+  SCHEDULED             0.000  0.000  0.000        8
+  UNKNOWN               0.071  1.000  0.133        2
+[tool_required]  accuracy=0.7155
+  class                  prec    rec     f1  support
+  NONE                  0.071  1.000  0.133        2
+  LLM                   0.000  0.000  0.000        1
+  VECTOR_DB             1.000  1.000  1.000       16
+  WEB_SEARCH            1.000  0.938  0.968       32
+  FILE_SYSTEM           1.000  0.625  0.769       24
+  APP_MANAGER           1.000  0.438  0.609       16
+  DEVICE_CONTROL        1.000  0.812  0.897       16
+  BROWSER               0.000  0.000  0.000        0
+  MEMORY                0.000  0.000  0.000        0
+  OS_COMMAND            0.000  0.000  0.000        9
+
+--- Misclassified sentences ---
+[CHAT]  1 errors:
+    'I need some help' -> true=CHAT, pred=UNKNOWN
+[DEVICE_CONTROL]  3 errors:
+    'enable wifi' -> true=DEVICE_CONTROL, pred=UNKNOWN
+    'enable bluetooth' -> true=DEVICE_CONTROL, pred=UNKNOWN
+    'increase bluetooth' -> true=DEVICE_CONTROL, pred=UNKNOWN
+[FILE_SEARCH]  9 errors:
+    'search my files for my notes' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search my files for my todo list' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search my files for my diary' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search my files for the invoice' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search my files for my shopping list' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search for my diary on my computer' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search for my resume on my computer' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search for my research notes on my computer' -> true=FILE_SEARCH, pred=UNKNOWN
+    'search for my notes on my computer' -> true=FILE_SEARCH, pred=UNKNOWN
+[OPEN_APP]  9 errors:
+    'run Firefox' -> true=OPEN_APP, pred=UNKNOWN
+    'run Zoom' -> true=OPEN_APP, pred=UNKNOWN
+    'run the calendar' -> true=OPEN_APP, pred=UNKNOWN
+    'run Discord' -> true=OPEN_APP, pred=UNKNOWN
+    'run Spotify' -> true=OPEN_APP, pred=UNKNOWN
+    'run Word' -> true=OPEN_APP, pred=UNKNOWN
+    'run VLC' -> true=OPEN_APP, pred=UNKNOWN
+    'run Notepad' -> true=OPEN_APP, pred=UNKNOWN
+    'I need Spotify open' -> true=OPEN_APP, pred=UNKNOWN
+[SYSTEM_COMMAND]  9 errors:
+    'show me the running processes' -> true=SYSTEM_COMMAND, pred=UNKNOWN
+    'remind me about quantum computing' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about the French Revolution' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about Python programming' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about black holes' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about the Roman Empire' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about cryptography' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about deep learning' -> true=SYSTEM_COMMAND, pred=GENERAL_QA
+    'remind me about artificial intelligence' -> true=SYSTEM_COMMAND, pred=UNKNOWN
+[WEB_SEARCH]  2 errors:
+    'search the internet for history of the French Revolution' -> true=WEB_SEARCH, pred=UNKNOWN
+    'search the web for the French Revolution' -> true=WEB_SEARCH, pred=UNKNOWN

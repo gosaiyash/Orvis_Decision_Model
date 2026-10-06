@@ -1,0 +1,497 @@
+text,route,knowledge_source,operation,time_dependency,tool_required
+kindly connect to bluetooth please,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i need you to pull the important points on neural networks from my documents now,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+could you please pull the important points on sql joins from my textbook pdf now,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+i need firefox opened,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+i need you to book two tickets for the movie now,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+that thing,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+kindly add a line to data.csv,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+look at my documents and explain the solar system,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+write a file data.csv with the text meeting at 5,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+orvis retrieve black holes from my textbook pdf quickly,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+and then,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+turn down the sound,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+discard my old mp3 files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+boot up file explorer,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+orvis erase my old text files now,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+please look at my project report and explain deadlock please,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+add a new text file named summary.pdf,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+execute the command ping google.com now,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+pay my electricity bill,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+could you please scrap the marksheet file now,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis set a 20 minute alarm please,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+please create a blank file data.csv,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+hey orvis what do you know about napoleon yaar,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+locate the resume i saved last month,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+append a line to draft.docx,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+do an online search for today's match schedule,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+could you please tell me the latest python version now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+don't touch my project backup folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+load linkedin,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+lookup latest news about isro,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+banana purple elephant,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+i want you to close the firefox browser,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+please connect to mobile hotspot,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+connect to mobile hotspot,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+bhai what was the last thing i told you,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+create a blank file notes.txt,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+say something nice,CHAT,NONE,CHAT,STATIC,LLM
+erase my old text files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+look up my presentation on my pc,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search the web for the time in tokyo right now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what do you know about albert einstein,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+could you unmute my sound please,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i want you to unmute my speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+describe the partition of india,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+you are so smart,CHAT,NONE,CHAT,STATIC,LLM
+see sensex today on google,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+bring up pycharm,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+i am feeling sad,CHAT,NONE,CHAT,STATIC,LLM
+please send a whatsapp message to rahul now,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+locate the python project i saved last month,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+search the web for today's top headlines,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+calculate 18 divided by 4,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+i need pycharm opened,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+bhai increase the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+search the embeddings database for photosynthesis,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+bhai locate my budget sheet file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+orvis close the chrome browser quickly,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+erase my old video files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis reboot the pc now,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+could you find my zip files quickly,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+i want to see flipkart,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+what does git branching mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+schedule a shutdown in 30 minutes,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+erase my old pdf files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+bhai what's today's date please,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+don't touch my orvis data folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+the the the,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+could you find my word files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+thanks orvis,CHAT,NONE,CHAT,STATIC,LLM
+i need you to remove the resume from my computer yaar,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis kill file explorer,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+bhai google latest news about isro,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+i need you to google bitcoin price right now now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+could you please unmute my speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+remove the resume from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis create a blank file summary.pdf quickly,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+turn battery saver on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i did not understand photosynthesis please explain,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+add a line to summary.pdf,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+hey orvis give me an example of binary search,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+please add a new text file named summary.pdf for me,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+what do you know about apj abdul kalam,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+get me some links for online courses for machine learning,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+bhai search for the latest news on neural networks quickly,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+append a line to data.csv,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+can you search for the latest news on photosynthesis now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+bhai lookup the nifty value now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+i want you to lookup current petrol price in gujarat,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what does photosynthesis mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+hey orvis erase my old excel files now,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+could you please load youtube yaar,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+i need you to execute the command systeminfo for me,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+good to see you,CHAT,NONE,CHAT,STATIC,LLM
+get the closest matching passages for compound interest from my database,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+bhai order a pizza from dominos yaar,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+semantic search for deadlock in my knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what is 15 percent of 2400,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+nice to meet you,CHAT,NONE,CHAT,STATIC,LLM
+hey orvis retrieve democracy from my study material,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+check battery percentage,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+i need you to semantic search for the internet in my knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what is albert einstein famous for,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+sleep the pc yaar,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+how's it going,CHAT,NONE,CHAT,STATIC,LLM
+i need you to write a file data.csv with the text meeting at 5 please,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+turn focus assist on for me,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+look up my college timetable on my pc,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+orvis find articles about what happened in 2020 now,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search for the latest news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+i want you to lock the screen,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+hey orvis what is 340 plus 275,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+quickly describe the partition of india,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+delete the folder music on the e drive for me,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+write a file summary.pdf with the text buy milk,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+create a new folder called study material on the c drive,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+navigate to amazon,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+increase the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+please turn night light on please,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i want you to delete the folder college on the desktop now,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+see the latest cricket score on google,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+bhai get the closest matching passages for neural networks from my database yaar,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what did i ask you earlier today please,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+sleep the pc,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+can you mute the sound,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+how have you been,CHAT,NONE,CHAT,STATIC,LLM
+look up my lecture notes on my pc,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+create a new folder called temp in the documents folder yaar,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+navigate to google maps yaar,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+tell me the time in tokyo right now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what's new,CHAT,NONE,CHAT,STATIC,LLM
+do you have feelings,CHAT,NONE,CHAT,STATIC,LLM
+give me an example of democracy yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+kill file explorer,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+get me some links for online courses for machine learning please,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+i need you to locate the project report i saved last month for me,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+can you set a 5 minute alarm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+find articles about the 1999 kargil war,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+bhai what is 2 to the power 10 yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+add a line to data.csv,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+get the closest matching passages for blockchain from my database,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+kindly search my files for assignment now,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look for my marksheet,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+i need you to append a line to data.csv quickly,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+scrap the bank statement file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+search my files for project report,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+quickly describe the industrial revolution yaar,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+erase my old powerpoint files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+make the volume louder for me,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+mute the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+book two tickets for the movie,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+i need you to pull the important points on the internet from my research papers please,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+i want you to connect to mobile hotspot quickly,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i can't find my marksheet file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+i need you to terminate outlook quickly,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+run a semantic search on my knowledge base for recursion,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+i did not understand overfitting please explain yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+can you discard my old excel files yaar,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis quit task manager,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+unmute my sound,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+search my files for resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+can you keep me company,CHAT,NONE,CHAT,STATIC,LLM
+i want you to look for my marksheet please,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+which file is named main.py,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+could you please write a file summary.pdf with the text buy milk,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+semantic search for vaccines in my knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+don't mute the speakers,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+lock this computer,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+bhai which file is named data.csv quickly,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+locate my marksheet file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+are you a robot,CHAT,NONE,CHAT,STATIC,LLM
+i need you to erase my old powerpoint files quickly,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+alarm for 9 pm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+i want you to turn battery saver on for me,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+how much ram is being used,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+discard my old powerpoint files quickly,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+don't touch my assignments folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+mute the sound,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+tell me today's match schedule,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+hey orvis what is mahatma gandhi famous for please,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+search inside my documents for supply and demand quickly,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+so yeah,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+execute the command systeminfo,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+search inside my documents for overfitting,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+hey orvis terminate file explorer,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+add a new text file named readme.md,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+tell me the latest python version,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+don't touch my invoices 2026 folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+could you please i want to see instagram,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+create a new folder called study material in the downloads folder,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+which file is named draft.docx,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+delete,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+what did i tell you yesterday,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+i need you to look for my offer letter now,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+create a new folder called assignments in the pictures folder,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+what was the last thing i told you,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+search the embeddings database for operating systems,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+can you be my friend,CHAT,NONE,CHAT,STATIC,LLM
+delete the folder music on the d drive,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+find articles about the 2011 cricket world cup final,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+bhai what did i tell you yesterday,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+could you please open the zoom application yaar,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+look for my offer letter,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+mute the microphone quickly,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+orvis create a new folder called assignments in the pictures folder now,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+could you run a semantic search on my knowledge base for git branching,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+delete the folder study material in the pictures folder quickly,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis run a semantic search on my knowledge base for inflation yaar,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+get the closest matching passages for deadlock from my database,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+can you locate the offer letter i saved last month now,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+hey orvis execute the command tasklist yaar,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+please see sensex today on google now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+can you get the closest matching passages for compound interest from my database yaar,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+pull the important points on gradient descent from my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+quickly what does cloud computing mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+write a file summary.pdf with the text call the bank,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+reboot the system in 30 minutes,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+delete the folder study material in the pictures folder,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+orvis quit powerpoint for me,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+i want you to erase my old pdf files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+what's today's date,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+find articles about the 2008 financial crisis,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+kindly write a file draft.docx with the text revise chapter 4 for me,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+order a pizza from dominos,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+put finish the assignment in notes.txt,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+tell me a story,CHAT,NONE,CHAT,STATIC,LLM
+are you smart,CHAT,NONE,CHAT,STATIC,LLM
+search inside my documents for supply and demand,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+i did not understand compound interest please explain,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+locate the project report i saved last month,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+reboot the system in 10 minutes now,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+please mute the speakers now,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+retrieve democracy from my study material,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+don't touch my python practice folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+set a 10 minute alarm now,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+i want you to terminate calculator quickly,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+bring up edge,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+hey orvis close the firefox browser please,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+terminate file explorer,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+write a file readme.md with the text call the bank,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+set a 5 minute alarm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+thank you,CHAT,NONE,CHAT,STATIC,LLM
+calculate 12 percent of 850,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+add a new text file named draft.docx,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+search inside my uploaded pdf for vaccines,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+google bitcoin price right now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+scrap the marksheet file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+find,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+turn do not disturb on for me,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+what's your favorite food,CHAT,NONE,CHAT,STATIC,LLM
+could you please add a line to todo.txt,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+make the screen darker,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+discard my old word files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+find my word files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+orvis connect to wifi quickly,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+discard my old excel files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+i can't find my lecture notes file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+please reboot the system at 11 pm now,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+tell me gold rate today,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+turn do not disturb on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i can't find my assignment file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+do an online search for the latest iphone price in india please,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+close the teams window,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+orvis mute the microphone yaar,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+how does climate change work,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+what is 2 to the power 10,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+kindly put pay the rent in data.csv yaar,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+locate my budget sheet file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+create a new folder called trip photos in the pictures folder,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+add a line to draft.docx,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+alarm for 6:15 am,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+i want you to discard my old word files for me,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+orvis how does supply and demand work,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+you are awesome,CHAT,NONE,CHAT,STATIC,LLM
+i am nervous about my exam,CHAT,NONE,CHAT,STATIC,LLM
+kill telegram,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+don't touch my study material folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+hey orvis search my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+see current petrol price in gujarat on google,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what does cloud computing mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain recursion in simple words,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+book a flight to delhi,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+find my powerpoint files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for the latest news on photosynthesis,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+delete the folder music on the d drive please,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+hey orvis scrap the bank statement file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+scrap the marksheet file for me,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+my neighbour has a new car,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+lookup the nifty value now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+navigate to wikipedia,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+calculate 340 plus 275,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+semantic search for machine learning in my knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+jumping seven paper cloud,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+how does the internet work,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+close the file explorer window,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+could you please search inside my uploaded pdf for vaccines,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+please look up my photos from the trip on my pc,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+hey orvis which file is named readme.md,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+create,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+find my zip files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look at my textbook pdf and explain sql joins,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+cpu load,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+i want you to add a line to draft.docx,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+can you get me some links for yoga exercises for back pain quickly,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+quickly what is 18 divided by 4,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+hey orvis do an online search for bitcoin price right now yaar,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+open the excel application,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+erase my old excel files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+i want you to search the web for sensex today,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+kill paint for me,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+reboot the system after 1 hour,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+search my files for invoice,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+do you like music,CHAT,NONE,CHAT,STATIC,LLM
+please what is apj abdul kalam famous for,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+google latest news about isro,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+can you append a line to main.py yaar,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+i need you to unmute my microphone now,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+lock the screen,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+i want you to i can't find my offer letter file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+close the chrome browser,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+remove the electricity bill from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+i can't find my offer letter file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+bhai schedule a shutdown after 1 hour,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+can you mute the sound yaar,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+don't touch my temp folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do you remember what i said last week,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+turn focus assist on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+bhai convert 3 liters to millilitres yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+list all running tasks,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+what did we talk about last time,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+could you discard my old mp3 files for me,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+retrieve the internet from my textbook pdf quickly,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+orvis connect to bluetooth quickly,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+search for the latest news on recursion,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+what day is it today,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+please bring up edge now,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+send a whatsapp message to rahul,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+kindly remove the presentation from my computer quickly,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get me some links for yoga exercises for back pain,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+alarm for 9 pm yaar,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+can you transfer money to my friend,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+get me some links for tourist places in goa,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+i need you to i want to see github quickly,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+scrap the assignment file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+i want you to retrieve black holes from my research papers quickly,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+the,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+give me an example of machine learning,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+create a blank file draft.docx,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+explain overfitting in simple words,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+i want you to unmute my sound,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+could you please do an online search for sensex today for me,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+open the excel application quickly,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+could you search my files for project report now,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+don't touch my college folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+bhai convert 10 inches to cm,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+could you get the closest matching passages for blockchain from my database,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what's my ip,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+execute the command dir,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+what is apj abdul kalam famous for,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+write a file draft.docx with the text revise chapter 4,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+turn night light on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+which file is named data.csv,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+never restart my pc,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+list running programs,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+bhai explain object oriented programming in simple words,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+i did not understand data structures please explain,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+could you please load youtube,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+can you load amazon,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+convert 100 miles to km,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+don't touch my music folder,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please find articles about the 2011 cricket world cup final,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+run a semantic search on my knowledge base for gradient descent,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+i need calculator opened,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+could you please search the embeddings database for photosynthesis,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+scrap the invoice file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+show cpu usage,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+locate my python project file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+execute the command ping google.com,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+orvis convert 10 inches to cm yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+locate the offer letter i saved last month,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+can you lookup latest news about isro please,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find my pdf files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+could you semantic search for cloud computing in my knowledge base quickly,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+create a blank file notes.txt now,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+delete the folder college on the desktop,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+pull the important points on neural networks from my documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+search the embeddings database for vaccines,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what did i ask you earlier today,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+can you lock this computer for me,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+you are funny,CHAT,NONE,CHAT,STATIC,LLM
+what do you think about life,CHAT,NONE,CHAT,STATIC,LLM
+search inside my project report for photosynthesis,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+bhai look up my presentation on my pc please,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+orvis quit teams,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+kindly i need firefox opened please,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+append a line to main.py,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+bhai turn focus assist on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+i need you to tell me the time in tokyo right now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+put pay the rent in data.csv please,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+i want you to get me some links for free resume templates yaar,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+bhai unmute my sound quickly,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+put call the bank in summary.pdf,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+tell me the time,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+describe the cold war,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+bhai locate my bank statement file quickly,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+remove the bank statement from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+bhai put call the bank in summary.pdf,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+schedule a shutdown in 10 minutes,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+open,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+add a new text file named main.py,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+could you kill task manager,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+kindly add a new text file named summary.pdf for me,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+delete the folder college in the pictures folder,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+quit powerpoint,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+i want you to open the whatsapp application,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+delete the folder music on the e drive,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+reboot the pc,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+which file is named readme.md,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+add a line to summary.pdf please,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+please create a new folder called trip photos in the pictures folder,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+i want you to run a semantic search on my knowledge base for vaccines now,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+what does deadlock mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+have i mentioned my birthday before,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+can you close the file explorer window,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+what do you know about mahatma gandhi,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+look at my research papers and explain photosynthesis,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+terminate calculator,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+thanks a lot,CHAT,NONE,CHAT,STATIC,LLM
+transfer money to my friend,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+please what does photosynthesis mean,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+connect to bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+give me an example of normalization in databases,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+quit task manager,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+hey orvis set a 10 minute alarm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+bhai calculate 18 divided by 4,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+alarm for 6 am,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+do not lock the screen,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+i did not understand photosynthesis please explain yaar,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+create a blank file readme.md,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+what is mahatma gandhi famous for,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+what is my ip address,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+remove the presentation from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+search inside my documents for gradient descent for me,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what's the date,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+hey orvis remove the electricity bill from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+table window running blue,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+i am so happy today,CHAT,NONE,CHAT,STATIC,LLM
+is my laptop charging,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+find my csv files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+make the volume louder,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+unmute my speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+could you please get the closest matching passages for machine learning from my database yaar,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+add a line to todo.txt,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+could you append a line to draft.docx quickly,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+mute the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+open the zoom application,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+unmute my microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+could you please add a new text file named report.docx,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+set a 10 minute alarm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+connect to wifi,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+search my knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+hey orvis search the web for the latest cricket score for me,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+navigate to google maps,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+load instagram,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+can you remove the project report from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+append a line to budget.xlsx,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+can you search the embeddings database for gradient descent,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+reboot the system in 10 minutes,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+bhai scrap the invoice file yaar,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+i can't find my budget sheet file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+look at my research papers and explain overfitting for me,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+do an online search for the latest cricket score,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+pull the important points on democracy from my lecture notes,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+quickly have i mentioned my birthday before,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+bhai find articles about the 2011 cricket world cup final please,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look for my assignment,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+boot up vlc,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+discard my old powerpoint files,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+discard my old mp3 files now,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+search,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+remove the project report from my computer,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+lookup current petrol price in gujarat,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+describe the 2008 financial crisis,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+orvis what did we talk about last time yaar,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+i want you to mute the microphone for me,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+run a semantic search on my knowledge base for git branching,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+orvis how much ram is being used,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+scrap the lecture notes file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+give me an example of data structures please,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+locate my electricity bill file,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+could you please see the latest cricket score on google yaar,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+orvis which file is named readme.md quickly,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+retrieve black holes from my research papers,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+the tea is cold,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+search for the latest news on cloud computing,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+schedule a shutdown after 1 hour,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+i want you to connect to mobile hotspot,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL

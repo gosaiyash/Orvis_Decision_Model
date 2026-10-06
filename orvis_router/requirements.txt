@@ -1,0 +1,11 @@
+# Orvis Router requirements
+# Core (must be present)
+numpy>=1.24.0
+
+# Metrics only (no model code)
+scikit-learn>=1.3.0
+
+# Optional: memory measurement in benchmark.py
+psutil>=5.9.0
+
+# No torch, transformers, sentence-transformers, or any pretrained resource.

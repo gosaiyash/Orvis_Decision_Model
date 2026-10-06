@@ -1,0 +1,123 @@
+{
+  "_comment": "Orvis Router v2 -- all class lists, hyper-params, thresholds, and paths. Nothing is hard-coded elsewhere.",
+  "classes": {
+    "route": [
+      "GENERAL_QA",
+      "CHAT",
+      "RAG",
+      "WEB_SEARCH",
+      "FILE_SEARCH",
+      "FILE_CREATE",
+      "FILE_DELETE",
+      "OPEN_APP",
+      "DEVICE_CONTROL",
+      "SYSTEM_COMMAND",
+      "UNKNOWN"
+    ],
+    "knowledge_source": [
+      "NONE",
+      "PRIVATE_DOCUMENT",
+      "LOCAL_FILE",
+      "VECTOR_DB",
+      "WEB",
+      "MEMORY",
+      "SYSTEM"
+    ],
+    "operation": [
+      "NONE",
+      "ANSWER",
+      "RETRIEVE",
+      "SEARCH",
+      "CREATE",
+      "DELETE",
+      "OPEN",
+      "UPDATE",
+      "EXECUTE",
+      "CONTROL",
+      "CHAT"
+    ],
+    "time_dependency": [
+      "STATIC",
+      "CURRENT",
+      "HISTORICAL",
+      "SCHEDULED",
+      "UNKNOWN"
+    ],
+    "tool_required": [
+      "NONE",
+      "LLM",
+      "VECTOR_DB",
+      "WEB_SEARCH",
+      "FILE_SYSTEM",
+      "APP_MANAGER",
+      "DEVICE_CONTROL",
+      "BROWSER",
+      "MEMORY",
+      "OS_COMMAND"
+    ]
+  },
+  "heads": [
+    "route",
+    "knowledge_source",
+    "operation",
+    "time_dependency",
+    "tool_required"
+  ],
+  "model": {
+    "hidden_size": 128,
+    "h2": 64,
+    "lr": 0.001,
+    "epochs": 80,
+    "batch_size": 64,
+    "patience": 15,
+    "dropout": 0.2,
+    "input_dropout": 0.3,
+    "weight_decay": 0.0001,
+    "min_freq": 2,
+    "seed": 42,
+    "loss_weights": {
+      "route": 1.5,
+      "knowledge_source": 1.0,
+      "operation": 1.0,
+      "time_dependency": 1.0,
+      "tool_required": 1.0
+    },
+    "use_tfidf": false,
+    "confidence_agg": "geometric_mean"
+  },
+  "thresholds": {
+    "_comment": "min_conf is per-route. Default applies to all routes not listed.",
+    "default_min_conf": 0.7,
+    "default_min_margin": 0.15,
+    "default_max_entropy": 2.0,
+    "default_max_unk_ratio": 0.6,
+    "strict_routes": {
+      "FILE_DELETE": {
+        "min_conf": 0.85,
+        "min_margin": 0.2
+      },
+      "SYSTEM_COMMAND": {
+        "min_conf": 0.85,
+        "min_margin": 0.2
+      }
+    }
+  },
+  "temperature": {
+    "route": 1.2000000000000002,
+    "knowledge_source": 1.4500000000000002,
+    "operation": 1.3,
+    "time_dependency": 3.0,
+    "tool_required": 1.2000000000000002
+  },
+  "paths": {
+    "train_csv": "data/train.csv",
+    "validation_csv": "data/validation.csv",
+    "test_csv": "data/test.csv",
+    "challenge_csv": "data/challenge_test.csv",
+    "model_npz": "models/orvis_router.npz",
+    "vocab_json": "models/vocab.json",
+    "labels_json": "models/labels.json",
+    "meta_json": "models/meta.json",
+    "reports_dir": "reports/"
+  }
+}

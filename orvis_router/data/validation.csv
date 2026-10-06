@@ -1,0 +1,118 @@
+text,route,knowledge_source,operation,time_dependency,tool_required
+find today's news on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find today's headlines on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find current exchange rate on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find current events on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find the latest research on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find today's weather on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find live scores on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find latest news on the web,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+enable the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable the brightness,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable wifi,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+enable bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+book a flight to Paris,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+permanently delete the lecture notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete the project report,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete my research notes,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete the invoice,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete my diary,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete my journal,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete my todo list,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+permanently delete my code file,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+search my files for the lecture notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for my journal,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for my notes,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for my todo list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for my diary,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for the invoice,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for the presentation,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files for my shopping list,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+increase bluetooth,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase night mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase the microphone,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase airplane mode,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase the screen,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+increase the webcam,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+blah blah blah,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+show me the running processes,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+I need some help,CHAT,NONE,CHAT,STATIC,LLM
+remind me about quantum computing,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about the French Revolution,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about Python programming,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about black holes,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about the Roman Empire,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about cryptography,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about deep learning,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+remind me about artificial intelligence,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+look up historical information about renewable energy online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about deep learning online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about artificial intelligence online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about the stock market online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about machine learning online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about black holes online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about Python programming online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+look up historical information about cryptography online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+run Firefox,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run Zoom,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run the calendar,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run Discord,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run Spotify,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run Word,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run VLC,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+run Notepad,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+search the internet for history of cryptography,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of Python programming,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of artificial intelligence,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of evolution,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of black holes,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of climate change,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of neuroscience,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the internet for history of the French Revolution,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+search the web for the Roman Empire,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for the French Revolution,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for artificial intelligence,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for climate change,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for Python programming,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for world war 2,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for renewable energy,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search the web for black holes,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+search for the budget spreadsheet on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my diary on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my resume on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my research notes on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my journal on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my notes on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for the lecture notes on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search for my code file on my computer,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+I need Slack open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need Spotify open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need VLC open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need Chrome open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need Excel open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need the terminal open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need the calendar open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+I need Firefox open,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+what does my knowledge base say about renewable energy,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about black holes,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about the Roman Empire,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about the French Revolution,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about the stock market,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about deep learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about Python programming,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my knowledge base say about cryptography,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for machine learning in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for climate change in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for neuroscience in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for artificial intelligence in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for black holes in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for the French Revolution in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for renewable energy in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+look for cryptography in my personal knowledge base,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB

@@ -1,0 +1,74 @@
+text,route,knowledge_source,operation,time_dependency,tool_required
+locate pdf documents on my laptop,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+where did i put my resume,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+is there any excel sheet about budget on my pc,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+dig up the invoice i got last month,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+find that presentation i worked on yesterday,FILE_SEARCH,LOCAL_FILE,SEARCH,HISTORICAL,FILE_SYSTEM
+hunt for my python project,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+see if i have a file named notes.txt,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+show me every video file in downloads,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+bhai mera resume pdf dhundo,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+search my files,FILE_SEARCH,LOCAL_FILE,SEARCH,STATIC,FILE_SYSTEM
+make an empty folder named backup on the desktop,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+start a new text file called ideas,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+put a new python file called test in my projects folder,FILE_CREATE,LOCAL_FILE,CREATE,STATIC,FILE_SYSTEM
+jot down buy milk in todo.txt,FILE_CREATE,LOCAL_FILE,UPDATE,STATIC,FILE_SYSTEM
+wipe out the old screenshots folder,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+remove report.docx i do not need it anymore,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+trash everything in downloads,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+get rid of my old photos folder,FILE_DELETE,LOCAL_FILE,DELETE,STATIC,FILE_SYSTEM
+launch the chrome browser,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+fire up vs code,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+bring up the calculator,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+shut chrome,OPEN_APP,SYSTEM,CONTROL,STATIC,APP_MANAGER
+get me to github,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+open youtube,OPEN_APP,WEB,OPEN,STATIC,BROWSER
+kholo whatsapp,OPEN_APP,SYSTEM,OPEN,STATIC,APP_MANAGER
+crank up the volume,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+dim the screen a bit,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+turn the wifi off,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+silence the speakers,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+put bluetooth on,DEVICE_CONTROL,SYSTEM,CONTROL,STATIC,DEVICE_CONTROL
+power off the pc,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+what's the battery level,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+reboot in ten minutes,SYSTEM_COMMAND,SYSTEM,EXECUTE,SCHEDULED,OS_COMMAND
+snap a screenshot,SYSTEM_COMMAND,SYSTEM,EXECUTE,STATIC,OS_COMMAND
+wake me at 6 am,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+what's the time right now,SYSTEM_COMMAND,SYSTEM,EXECUTE,CURRENT,OS_COMMAND
+remind me to call mom tomorrow at 5 pm,SYSTEM_COMMAND,SYSTEM,CREATE,SCHEDULED,OS_COMMAND
+what's the cricket score right now,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+any news about the election today,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+is it going to rain tomorrow in surat,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+find me good tutorials on docker online,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+what is the dollar rate today,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search for the latest news,WEB_SEARCH,WEB,SEARCH,CURRENT,WEB_SEARCH
+search the internet,WEB_SEARCH,WEB,SEARCH,STATIC,WEB_SEARCH
+look up the history of the internet online,WEB_SEARCH,WEB,SEARCH,HISTORICAL,WEB_SEARCH
+using my own notes explain deadlock,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+what does my project report say about testing,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+dig into my knowledge base for transformers,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+search my private knowledge base,RAG,VECTOR_DB,RETRIEVE,STATIC,VECTOR_DB
+answer this using my private documents,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+find my private notes about machine learning,RAG,PRIVATE_DOCUMENT,RETRIEVE,STATIC,VECTOR_DB
+describe how a hash table works,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+what is the capital of france,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+when did the berlin wall fall,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+write a python function to reverse a list,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+explain recursion with an example,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+what happened in 2020,GENERAL_QA,NONE,ANSWER,HISTORICAL,LLM
+what is python,GENERAL_QA,NONE,ANSWER,STATIC,LLM
+yo orvis how's it going,CHAT,NONE,CHAT,STATIC,LLM
+i'm kinda sad today,CHAT,NONE,CHAT,STATIC,LLM
+cheer me up,CHAT,NONE,CHAT,STATIC,LLM
+thanks buddy,CHAT,NONE,CHAT,STATIC,LLM
+do you remember what i told you yesterday,CHAT,MEMORY,RETRIEVE,HISTORICAL,MEMORY
+remember that my exam is on friday,CHAT,MEMORY,UPDATE,STATIC,MEMORY
+the cat is on the sofa,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+purple monkey dishwasher,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+do not erase my files,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+arrange a taxi to the airport,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+my dog is sleeping,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+don't open chrome,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+never shut down my laptop,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+xyz abc qrs,UNKNOWN,NONE,NONE,UNKNOWN,NONE
+hmm okay,UNKNOWN,NONE,NONE,UNKNOWN,NONE

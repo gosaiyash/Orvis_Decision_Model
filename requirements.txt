@@ -1,0 +1,2 @@
+numpy>=1.26
+scikit-learn>=1.4   # only for evaluation metrics in the full build; the baseline does not need it
